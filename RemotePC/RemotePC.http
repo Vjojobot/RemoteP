@@ -1,0 +1,13 @@
+@RemotePC_HostAddress = http://localhost:5000
+
+POST {{RemotePC_HostAddress}}/media/playpause
+Accept: application/json
+
+###
+
+POST {{RemotePC_HostAddress}}/audio/volume
+Content-Type: application/json
+
+{
+  "level": 40
+}
