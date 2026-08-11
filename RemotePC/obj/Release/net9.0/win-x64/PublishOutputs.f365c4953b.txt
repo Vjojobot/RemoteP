@@ -1,0 +1,5 @@
+D:\Proyectos\RemoteP\RemotePC\bin\Release\net9.0\win-x64\publish\appsettings.Development.json
+D:\Proyectos\RemoteP\RemotePC\bin\Release\net9.0\win-x64\publish\appsettings.json
+D:\Proyectos\RemoteP\RemotePC\bin\Release\net9.0\win-x64\publish\RemotePC.pdb
+D:\Proyectos\RemoteP\RemotePC\bin\Release\net9.0\win-x64\publish\aspnetcorev2_inprocess.dll
+D:\Proyectos\RemoteP\RemotePC\bin\Release\net9.0\win-x64\publish\RemotePC.exe

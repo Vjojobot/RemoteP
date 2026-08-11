@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RemotePC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fa39870208e295f3b78bc3a387d60e30d0535524")]
 [assembly: System.Reflection.AssemblyProductAttribute("RemotePC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RemotePC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

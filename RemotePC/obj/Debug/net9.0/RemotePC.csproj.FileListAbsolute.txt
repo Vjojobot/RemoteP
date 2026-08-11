@@ -32,10 +32,10 @@ D:\Proyectos\RemoteP\RemotePC\obj\Debug\net9.0\staticwebassets.build.json
 D:\Proyectos\RemoteP\RemotePC\obj\Debug\net9.0\staticwebassets.build.json.cache
 D:\Proyectos\RemoteP\RemotePC\obj\Debug\net9.0\staticwebassets.development.json
 D:\Proyectos\RemoteP\RemotePC\obj\Debug\net9.0\staticwebassets.build.endpoints.json
-D:\Proyectos\RemoteP\RemotePC\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
 D:\Proyectos\RemoteP\RemotePC\obj\Debug\net9.0\RemotePC.csproj.Up2Date
 D:\Proyectos\RemoteP\RemotePC\obj\Debug\net9.0\RemotePC.dll
 D:\Proyectos\RemoteP\RemotePC\obj\Debug\net9.0\refint\RemotePC.dll
 D:\Proyectos\RemoteP\RemotePC\obj\Debug\net9.0\RemotePC.pdb
 D:\Proyectos\RemoteP\RemotePC\obj\Debug\net9.0\RemotePC.genruntimeconfig.cache
 D:\Proyectos\RemoteP\RemotePC\obj\Debug\net9.0\ref\RemotePC.dll
+D:\Proyectos\RemoteP\RemotePC\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt

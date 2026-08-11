@@ -5,8 +5,15 @@ namespace RemotePC.Endpoints
 {
     public static class AudioEndpoints
     {
+        // Lista los nombres de los dispositivos de salida activos
         public static void MapAudioEndpoints(this IEndpointRouteBuilder app)
         {
+            app.MapGet("/audio/devices", async (AudioService audioService) =>
+            {
+                var devices = await audioService.GetOutputDeviceNamesAsync();
+                return Results.Ok(devices);
+            });
+
             // El servidor espera un JSON como: { "level": 50 }
             app.MapPost("/audio/volume", async (VolumeRequest request, AudioService audioService) =>
             {
